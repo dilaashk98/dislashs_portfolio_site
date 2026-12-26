@@ -1,0 +1,31 @@
+PORTFOLIO UPDATE — SCREENSHOT SETUP
+
+Replace the contents of your website folder with the updated index.html, style.css, mediaqueries.css and script.js. Keep your existing assets folder.
+
+The updated galleries are ready. Add your own screenshots into the assets folder using these exact filenames:
+
+DreamWalk.LK
+- dreamwalk-homepage.jpg
+- dreamwalk-collection.jpg
+- dreamwalk-product.jpg
+- dreamwalk-mobile.jpg
+
+Nethara Organics
+- nethara-homepage.jpg
+- nethara-collection.jpg
+- nethara-product.jpg
+
+Hotel Sanda
+- hotelsanda-homepage.jpg
+- hotelsanda-rooms.jpg
+- hotelsanda-mobile.jpg
+
+Business website concept
+- business-concept-home.jpg
+- business-concept-services.jpg
+
+Screenshot suggestions: capture the actual website at desktop width (around 1440 px) and use a separate mobile capture for the mobile view. Save as JPG or PNG, but if you use PNG, change the matching .jpg extension in index.html.
+
+Until you add the images, the gallery displays a neat “SCREENSHOT TO BE ADDED” placeholder instead of a broken image. The existing demo preview images remain referenced in the project cards; keep your assets folder so those existing preview files and profile photos continue to load.
+
+Live links currently included: DreamWalk.LK and Hotel Sanda. Nethara has no live link added because a confirmed public URL was not supplied in the project files.
